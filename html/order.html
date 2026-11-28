@@ -12,7 +12,7 @@
 <body>
 
   <div class="site-header">
-    <h1 class="logo">Sweet Cakes</h1>
+    <h1 class="top-logo">Sweet Cakes</h1>
     <div class="nav">
       <a href="../index.html" class="nav-link">Home</a>
       <a href="cakes.html" class="nav-link">Cakes</a>
@@ -23,9 +23,11 @@
 
   <div class="main-content">
 
-    <h2 class="section-title">Order Request</h2>
+  <h2 class="section-title">Order Request</h2>
 
-    <form action="confirmation.html" class="order-form">
+  <form action="confirmation.html" class="order-form">
+
+    <div class="form-left">
 
       <div class="form-group">
         <label for="name" class="form-label">Name</label>
@@ -51,38 +53,52 @@
         </div>
       </div>
 
-      <div class="form-group">
-        <label for="flavor" class="form-label">Flavor</label>
-        <select id="flavor" name="flavor" class="form-input">
-          <option>Vanilla Bean</option>
-          <option>Chocolate Fudge</option>
-          <option>Red Velvet</option>
-          <option>Lemon</option>
-          <option>Strawberry</option>
-        </select>
+      <div class="form-row">
+
+        <div class="form-group">
+          <label for="flavor" class="form-label">Flavor</label>
+          <select id="flavor" name="flavor" class="form-input">
+            <option>Vanilla Bean</option>
+            <option>Chocolate Fudge</option>
+            <option>Red Velvet</option>
+            <option>Lemon</option>
+            <option>Strawberry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="date" class="form-label">Pickup date</label>
+          <input type="date" id="date" name="date" class="form-input">
+        </div>
+
       </div>
 
-      <div class="form-group">
-        <label for="date" class="form-label">Pickup date</label>
-        <input type="date" id="date" name="date" class="form-input">
-      </div>
+    </div>
 
-      <div class="form-group">
+    <div class="form-right">
+
+      <div class="form-group form-group-ideas">
         <label for="ideas" class="form-label">Design ideas</label>
         <textarea id="ideas" name="ideas" rows="5" cols="40" class="form-input form-textarea"></textarea>
       </div>
 
       <button type="submit" class="btn btn-primary">Submit Request</button>
 
-    </form>
+    </div>
 
-  </div>
+  </form>
 
-  <div class="site-footer">
-    <p class="footer-logo">SC</p>
-    <p class="footer-contact"><strong>Phone:</strong> 123-456-7890</p>
-    <p class="footer-contact"><strong>Email:</strong> info@sweetcakes.com</p>
-  </div>
+</div>
+
+<div class="site-footer">
+    <div class="footer-logo">
+      <h1 class="bottom-logo">SC</h1>
+    </div>
+    <div class = 'footer-contact'>
+      <p class="footer-phone"><strong>Phone:</strong> 123-456-7890</p>
+      <p class="footer-email"><strong>Email:</strong> info@sweetcakes.com</p>
+    </div>
+</div>
 
 </body>
 </html>
