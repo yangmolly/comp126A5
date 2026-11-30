@@ -40,7 +40,8 @@ body {
     font-size: 20px;
 }
 
-.nav a:hover {
+.nav a:hover,
+.nav a:focus {
     color: #F3B6C0;
     text-decoration: underline;
 }
@@ -100,7 +101,8 @@ body {
     color: #FFF8F0;
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+.btn-primary:focus {
     background-color: #F3B6C0;
     color: #4A2C23;
 }
@@ -110,7 +112,8 @@ body {
     color: #4A2C23;
 }
 
-.btn-secondary:hover {
+.btn-secondary:hover,
+.btn-secondary:focus {
     background-color: #B9D3A8;
     color: #4A2C23;
 }
